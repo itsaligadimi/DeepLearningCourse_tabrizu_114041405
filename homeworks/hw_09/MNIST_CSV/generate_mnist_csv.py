@@ -1,26 +1,16 @@
-def convert(imgf, labelf, outf, n):
-    f = open(imgf, "rb")
-    o = open(outf, "w")
-    l = open(labelf, "rb")
+"""CLI wrapper: download MNIST and generate CSV files."""
 
-    f.read(16)
-    l.read(8)
-    images = []
+import sys
+from pathlib import Path
 
-    for i in range(n):
-        image = [ord(l.read(1))]
-        for j in range(28*28):
-            image.append(ord(f.read(1)))
-        images.append(image)
+ROOT = Path(__file__).resolve().parents[2]
+HW09_DIR = ROOT / "homeworks" / "hw_09"
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+if str(HW09_DIR) not in sys.path:
+    sys.path.insert(0, str(HW09_DIR))
 
-    for image in images:
-        o.write(",".join(str(pix) for pix in image)+"\n")
-    f.close()
-    o.close()
-    l.close()
+from mnist_data import ensure_mnist_csv
 
-convert("train-images.idx3-ubyte", "train-labels.idx1-ubyte",
-        "mnist_train.csv", 60000)
-convert("t10k-images.idx3-ubyte", "t10k-labels.idx1-ubyte",
-        "mnist_test.csv", 10000)
-
+if __name__ == "__main__":
+    ensure_mnist_csv(Path(__file__).resolve().parent)

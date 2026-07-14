@@ -5,12 +5,16 @@ from random import Random
 
 # Allow running this file from any working directory (so imports like `tools...` work)
 ROOT = Path(__file__).resolve().parents[2]
+HW09_DIR = Path(__file__).resolve().parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+if str(HW09_DIR) not in sys.path:
+    sys.path.insert(0, str(HW09_DIR))
 
 import tools.nn.utils as ut
 from tools.nn.nn import Network, InputLayer, FcLayer, Conv2DLayer, Flatten, MaxPoolLayer
 from tools.nn.activation_functions import relu, softmax
+from mnist_data import ensure_mnist_csv
 
 
 def one_hot(label: int, num_classes: int = 10):
@@ -77,8 +81,7 @@ net = Network(
     optimizer="adam",
 )
 
-train_csv = ROOT / "homeworks" / "hw_09" / "MNIST_CSV" / "mnist_train.csv"
-test_csv = ROOT / "homeworks" / "hw_09" / "MNIST_CSV" / "mnist_test.csv"
+train_csv, test_csv = ensure_mnist_csv(ROOT / "homeworks" / "hw_09" / "MNIST_CSV")
 
 # Start with smaller subsets for faster iteration; increase as needed.
 full_train_data = load_mnist_csv(train_csv, max_samples=6000)

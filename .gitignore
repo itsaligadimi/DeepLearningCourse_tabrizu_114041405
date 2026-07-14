@@ -26,6 +26,11 @@ htmlcov/
 # Jupyter
 .ipynb_checkpoints/
 
+# MNIST (large; downloaded on demand via homeworks/hw_09/mnist_data.py)
+homeworks/hw_09/MNIST_CSV/mnist_train.csv
+homeworks/hw_09/MNIST_CSV/mnist_test.csv
+homeworks/hw_09/MNIST_CSV/raw/
+
 # Logs
 *.log
 
