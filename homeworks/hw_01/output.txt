@@ -1,0 +1,94 @@
+[1, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 0, 1, 0, 0, 1, 1, 0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1]
+(96, 100) (24, 100) (96,) (24,)
+Epoch 1 completed
+Epoch 2 completed
+Epoch 3 completed
+Epoch 4 completed
+Epoch 5 completed
+Epoch 6 completed
+Epoch 7 completed
+Epoch 8 completed
+Epoch 9 completed
+Epoch 10 completed
+Epoch 11 completed
+Epoch 12 completed
+Epoch 13 completed
+Epoch 14 completed
+Epoch 15 completed
+Epoch 16 completed
+Epoch 17 completed
+Epoch 18 completed
+Epoch 19 completed
+Epoch 20 completed
+Epoch 21 completed
+Epoch 22 completed
+Epoch 23 completed
+Epoch 24 completed
+Epoch 25 completed
+Epoch 26 completed
+Epoch 27 completed
+Epoch 28 completed
+Epoch 29 completed
+Epoch 30 completed
+Epoch 31 completed
+Epoch 32 completed
+Epoch 33 completed
+Epoch 34 completed
+Epoch 35 completed
+Epoch 36 completed
+Epoch 37 completed
+Epoch 38 completed
+Epoch 39 completed
+Epoch 40 completed
+Epoch 41 completed
+Epoch 42 completed
+Epoch 43 completed
+Epoch 44 completed
+Epoch 45 completed
+Epoch 46 completed
+Epoch 47 completed
+Epoch 48 completed
+Epoch 49 completed
+Epoch 50 completed
+Score: 83700 | Pred: X | Target: O
+Score: 52500 | Pred: X | Target: O
+Score: 88700 | Pred: X | Target: X
+Score: 86700 | Pred: X | Target: X
+Score: 96900 | Pred: X | Target: X
+Score: 81300 | Pred: X | Target: X
+Score: 107300 | Pred: X | Target: X
+Score: 76900 | Pred: X | Target: O
+Score: 81100 | Pred: X | Target: O
+Score: 67900 | Pred: X | Target: O
+Score: 82900 | Pred: X | Target: O
+Score: 84500 | Pred: X | Target: O
+Score: 104700 | Pred: X | Target: X
+Score: 68500 | Pred: X | Target: O
+Score: 68700 | Pred: X | Target: X
+Score: 71500 | Pred: X | Target: X
+Score: 68500 | Pred: X | Target: X
+Score: 92900 | Pred: X | Target: X
+Score: 73100 | Pred: X | Target: O
+Score: 76700 | Pred: X | Target: O
+Score: 70500 | Pred: X | Target: X
+Score: 95300 | Pred: X | Target: X
+Score: 85700 | Pred: X | Target: X
+Score: 89300 | Pred: X | Target: X
+Accuracy: 0.6666666666666666
+True Positives: 10
+False Positives: 4
+True Negatives: 6
+False Negatives: 4
+Min X: 68500
+Max O: 84500
+
+Live mode: draw an X or O. Close/cancel the window to exit.
+
+Score: 54500 | Pred: O
+Score: 110300 | Pred: X
+Score: 28300 | Pred: O
+Score: 50100 | Pred: O
+Score: 112700 | Pred: X
+Score: 89700 | Pred: X
+Score: 107300 | Pred: X
+Live mode exited.
